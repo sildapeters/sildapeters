@@ -39,7 +39,16 @@ The first two studies received journal cover recognition. A complete publication
 
 ## Research software
 
-My computational work emphasises physically motivated modelling, transparent analysis and reproducibility. Current research directions include automated simulation workflows, quantitative analysis of atomistic trajectories and the integration of machine learning interatomic potentials into materials modelling.
+[Computational materials analysis](https://github.com/sildapeters/sildapeters/tree/main/research-code)
+
+| Utility | Scientific purpose |
+| :--- | :--- |
+| [Diffusion analysis](https://github.com/sildapeters/sildapeters/blob/main/research-code/diffusion.py) | Self-diffusivity from mean square displacement |
+| [Thermal expansion](https://github.com/sildapeters/sildapeters/blob/main/research-code/thermal_expansion.py) | Volumetric expansion from temperature-dependent cell volumes |
+| [Prediction errors](https://github.com/sildapeters/sildapeters/blob/main/research-code/prediction_errors.py) | Energy-per-atom and force-component error metrics |
+
+The collection includes documented mathematical conventions, synthetic example datasets and analytical tests. These AI-assisted demonstration implementations are distinct from the original research production code.
+
 
 ---
 
