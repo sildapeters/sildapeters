@@ -1,0 +1,2 @@
+frame_id,atom_index,ref_fx,ref_fy,ref_fz,pred_fx,pred_fy,pred_fz
+a,0,0,0,0,0.1,-0.1,0
