@@ -1,42 +1,46 @@
 # Dr. Silda Peters
 
-**Computational Chemistry Researcher | Computational Materials Science**
+**Computational Chemistry · Materials Modelling · Molecular Simulation**
 
-Density Functional Theory · Molecular Dynamics · Porous Materials · Machine Learning for Materials
+[Google Scholar](https://scholar.google.com/citations?user=07HLNowAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-3916-2504) · [ResearchGate](https://www.researchgate.net/profile/Silda-Peters)
 
-## Research profile
+## Research overview
 
-I hold a PhD in Computational Chemistry from SRM Institute of Science and Technology, India. My doctoral research focused on understanding the structure–property relationships of flexible metal–organic frameworks (MOFs), with particular emphasis on gas adsorption, molecular diffusion, thermal expansion and framework flexibility.
+I am a computational chemist working at the intersection of electronic structure theory, atomistic simulation and materials science. I hold a PhD in Computational Chemistry from SRM Institute of Science and Technology, India.
 
-My research combines electronic structure calculations, atomistic simulations and scientific programming to investigate functional materials. I am particularly interested in extending physics-based simulation workflows through machine learning interatomic potentials and data-driven materials discovery.
+My research examines how local chemical interactions and collective structural dynamics govern the macroscopic properties of functional materials. A central focus is the thermodynamic and transport behaviour of flexible metal–organic frameworks (MOFs), with broader interests in electronic properties, material interfaces and machine learning approaches to atomistic modelling.
 
-## Research interests
+## Research themes
 
-- Flexible metal–organic frameworks and nanoporous materials
-- Gas adsorption, molecular transport and separation
-- Thermal response, structural transitions and framework flexibility
-- Electronic structure and interfacial properties of functional materials
-- Machine learning interatomic potentials and computational materials discovery
+| Research area | Scientific focus |
+| :--- | :--- |
+| Porous materials | Guest–framework interactions, adsorption and molecular transport |
+| Framework dynamics | Thermal expansion, structural transitions and flexibility |
+| Electronic structure | Structure–property relationships, charge distribution and material interfaces |
+| Data-driven modelling | Machine learning interatomic potentials and reproducible atomistic workflows |
 
-## Computational expertise
+## Selected publications
 
-| Area | Methods and tools |
-| --- | --- |
-| Electronic structure | Density functional theory, CP2K, VASP, Gaussian |
-| Atomistic simulation | Classical and ab initio molecular dynamics, LAMMPS, GROMACS |
-| Materials analysis | Mean square displacement, diffusion coefficients, radial distribution functions, thermal expansion |
-| Scientific programming | Python, NumPy, scientific data analysis and visualization |
-| Computational workflows | Linux, high-performance computing, PBS job scheduling |
-| Developing research interests | MACE, machine learning interatomic potentials and atomistic dataset preparation |
+- **Unlocking Thermal Flexibility in Ni-Based Fluorinated Square-Pillared MOFs: Insights into Pore Transitions and Node-Linker Dynamics.** *The Journal of Physical Chemistry C.* [Article](https://doi.org/10.1021/acs.jpcc.5c07920)
+- **Molecular Simulation Insights into Acid Gas Interactions within Ni-Based Fluorinated Square-Pillared Metal-Organic Framework.** *ChemPhysChem.* [Article](https://doi.org/10.1002/cphc.202500040)
+- **Investigation of Guest-Induced Flexibility in Pyrazine Derivative of ALFFIVE MOF via Molecular Simulation.** *Langmuir.* [Article](https://doi.org/10.1021/acs.langmuir.2c02027)
 
-## Research portfolio
+The first two studies received journal cover recognition. A complete publication record is available on [Google Scholar](https://scholar.google.com/citations?user=07HLNowAAAAJ&hl=en).
 
-This profile is being developed as a collection of reproducible computational research workflows. Planned contributions include molecular dynamics trajectory analysis, diffusion and thermal expansion calculations, electronic structure workflows, and machine learning dataset preparation.
+## Computational methods
 
-Each research repository will include documentation, methodological context and example inputs or outputs where appropriate. Published research and computational results will be linked to the corresponding workflows when available.
+| Methodology | Tools and techniques |
+| :--- | :--- |
+| Electronic structure theory | CP2K, VASP, Gaussian; periodic and molecular DFT |
+| Molecular simulation | LAMMPS, GROMACS, RASPA; classical and ab initio molecular dynamics, adsorption simulations |
+| Scientific computing | Python, NumPy, Linux, HPC and PBS workflows |
+| Trajectory analysis | Mean square displacement, diffusivity, radial distribution functions and structural dynamics |
+| Materials characterisation | Thermal expansion, pore evolution, electronic structure and interfacial analysis |
 
-## Research and collaboration
+## Research software
 
-I am interested in postdoctoral research and collaborative opportunities in computational chemistry, materials modelling, molecular simulations and machine learning for materials science.
+My computational work emphasises physically motivated modelling, transparent analysis and reproducibility. Current research directions include automated simulation workflows, quantitative analysis of atomistic trajectories and the integration of machine learning interatomic potentials into materials modelling.
 
 ---
+
+*From atomistic interactions to materials-scale behaviour.*
